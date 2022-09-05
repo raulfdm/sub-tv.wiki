@@ -8,6 +8,12 @@ To use their API, all you need is:
 - `password`: the same password you define in the account creation you'll be using here (tip: do not reuse passwords);
 - `apiKey`: you'll have to create one once your account is created.
 
+With this information, every time you use the CLI, it'll first do login to get an `Access Token` so you can find TvShows, series, movies, and also download subtitles.
+
+> Check https://opensubtitles.stoplight.io/docs/opensubtitles-api/73acf79accc0a-login
+
+To avoid asking you every single time your credentials, once you log in, your credentials information will be persisted in a JSON file at your home directory called `~/.subtv-db.json`.
+
 ## OpenSubtitles
 
 ### Creating an OpenSubtitles account
