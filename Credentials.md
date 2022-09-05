@@ -1,3 +1,5 @@
+## About
+
 This CLI is just a wrapper around [OpenSubtitles](https://opensubtitles.com/).
 
 That means you have to have your own OpenSubtitles credentials if you want to download subtitles from their services.
