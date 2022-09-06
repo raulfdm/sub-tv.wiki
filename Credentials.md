@@ -14,7 +14,7 @@ With this information, every time you use the CLI, it'll first do login to get a
 
 > Check https://opensubtitles.stoplight.io/docs/opensubtitles-api/73acf79accc0a-login
 
-To avoid asking you every single time your credentials, once you log in, your credentials information will be persisted in a JSON file in the CLI bin folder called `.subtv-db.json`.
+To avoid asking you every single time your credentials, once you log in, your credentials information will be persisted in a JSON file inside your home directory (`~/.subtv/db.json`).
 
 You can clean your credentials by selecting the option `Logout` in the main app.
 
